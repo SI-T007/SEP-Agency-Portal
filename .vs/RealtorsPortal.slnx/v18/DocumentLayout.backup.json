@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SEP Project\\Angular\\SEP-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|e:\\sep project\\angular\\sep-project\\realtorsportal.api\\models\\listingimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2689384A-B2E6-74DA-AE7C-CCF9612A2D69}|RealtorsPortal.API\\RealtorsPortal.API.csproj|solutionrelative:realtorsportal.api\\models\\listingimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\SeedData.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\SeedData.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\SeedData.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\SeedData.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:19:17.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T19:06:33.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwCcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T19:05:56.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\appsettings.json",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\appsettings.json",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\appsettings.json",
+              "RelativeToolTip": "RealtorsPortal.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T19:03:51.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:38:56.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\Models\\Category.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Models\\Category.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\Models\\Category.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:38:41.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListingImage.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Models\\ListingImage.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\Models\\ListingImage.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Models\\ListingImage.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\Models\\ListingImage.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:38:30.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Program.cs",
+              "RelativeDocumentMoniker": "RealtorsPortal.API\\Program.cs",
+              "ToolTip": "E:\\SEP Project\\Angular\\SEP-Project\\RealtorsPortal.API\\Program.cs",
+              "RelativeToolTip": "RealtorsPortal.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:37:47.161Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+.auth-wrapper {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e7eb 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-card {
+    max-width: 450px;
+    width: 100%;
+    background: white;
+    z-index: 2;
+    min-height: 550px;
+    display: flex;
+}
+
+.brand-logo {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    font-size: 2rem;
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #667eea;
+    background: white !important;
+}
+
+.btn-auth {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-auth:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(102, 126, 234, 0.4);
+}
+
+.input-group-text {
+    border: 1px solid #ced4da;
+    color: #4a5568;
+}
+
+.decor-circle-1 {
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 150px;
+    height: 150px;
+    background: rgba(102, 126, 234, 0.05);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.decor-circle-2 {
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+    width: 100px;
+    height: 100px;
+    background: rgba(118, 75, 162, 0.05);
+    border-radius: 50%;
+    z-index: 0;
+}

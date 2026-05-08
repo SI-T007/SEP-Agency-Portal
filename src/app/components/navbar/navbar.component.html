@@ -1,0 +1,70 @@
+<nav class="navbar navbar-expand-lg glass-nav sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" routerLink="/">
+            <div class="brand-icon">
+                <i class="bi bi-building"></i>
+            </div>
+            <span class="brand-text ms-2">Realtors<span class="text-primary">Portal</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/" routerLinkActive="active"
+                        [routerLinkActiveOptions]="{exact: true}">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/search" routerLinkActive="active">Browse All</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Categories
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li *ngFor="let cat of categories">
+                            <a class="dropdown-item" [routerLink]="['/search']"
+                                [queryParams]="{ categoryId: cat.id }">{{ cat.name }}</a>
+                        </li>
+                        <li *ngIf="categories.length === 0">
+                            <a class="dropdown-item disabled">Loading...</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/about" routerLinkActive="active">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/faq" routerLinkActive="active">FAQ</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link fw-bold" routerLink="/pricing" routerLinkActive="active">Pricing</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/contact" routerLinkActive="active">Contact</a>
+                </li>
+            </ul>
+            <!-- Compare icon always visible -->
+            <a routerLink="/compare" class="compare-nav-btn me-2" title="Compare Properties">
+                <i class="bi bi-arrow-left-right"></i>
+                <span class="compare-badge" *ngIf="compareCount > 0">{{ compareCount }}</span>
+            </a>
+
+            <div class="d-flex align-items-center gap-3" *ngIf="auth.isAuthenticated(); else authLinks">
+                <a [routerLink]="getDashboardRoute()" class="btn btn-dashboard">Dashboard</a>
+                <button (click)="logout()" class="btn btn-logout-icon" title="Logout">
+                    <i class="bi bi-box-arrow-right"></i>
+                </button>
+            </div>
+            <ng-template #authLinks>
+                <div class="d-flex align-items-center gap-2">
+                    <a routerLink="/login" class="btn btn-login">Login</a>
+                    <a routerLink="/register" class="btn btn-primary rounded-pill px-4 shadow-sm">Sign Up</a>
+                </div>
+            </ng-template>
+        </div>
+    </div>
+</nav>
